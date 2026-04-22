@@ -1,0 +1,207 @@
+Product ID: 0 Name: Office Laptop 0 Description: High quality office
+laptop 0 with advanced features and durable build. Price: $766.68
+Rating: 4.9 Color: Green
+
+Product ID: 1 Name: Electronics Router 1 Description: High quality
+electronics router 1 with advanced features and durable build. Price:
+$482.7 Rating: 4.8 Color: Red
+
+Product ID: 2 Name: Home Speaker 2 Description: High quality home
+speaker 2 with advanced features and durable build. Price: $236.39
+Rating: 4.3 Color: Red
+
+Product ID: 3 Name: Gaming Router 3 Description: High quality gaming
+router 3 with advanced features and durable build. Price: $876.84
+Rating: 4.9 Color: Grey
+
+Product ID: 4 Name: Fitness Mouse 4 Description: High quality fitness
+mouse 4 with advanced features and durable build. Price: $958.05 Rating:
+3.7 Color: Grey
+
+Product ID: 5 Name: Outdoor Router 5 Description: High quality outdoor
+router 5 with advanced features and durable build. Price: $385.16
+Rating: 3.8 Color: Grey
+
+Product ID: 6 Name: Outdoor Earbuds 6 Description: High quality outdoor
+earbuds 6 with advanced features and durable build. Price: $272.67
+Rating: 4.3 Color: Red
+
+Product ID: 7 Name: Office Printer 7 Description: High quality office
+printer 7 with advanced features and durable build. Price: $64.87
+Rating: 4.2 Color: Blue
+
+Product ID: 8 Name: Outdoor Monitor 8 Description: High quality outdoor
+monitor 8 with advanced features and durable build. Price: $431.68
+Rating: 4.3 Color: Green
+
+Product ID: 9 Name: Electronics Printer 9 Description: High quality
+electronics printer 9 with advanced features and durable build. Price:
+$473.44 Rating: 3.5 Color: White
+
+Product ID: 10 Name: Office Camera 10 Description: High quality office
+camera 10 with advanced features and durable build. Price: $38.72
+Rating: 4.2 Color: Grey
+
+Product ID: 11 Name: Electronics Headphones 11 Description: High quality
+electronics headphones 11 with advanced features and durable build.
+Price: $614.33 Rating: 3.6 Color: Blue
+
+Product ID: 12 Name: Gaming Power Bank 12 Description: High quality
+gaming power bank 12 with advanced features and durable build. Price:
+$714.5 Rating: 4.8 Color: Green
+
+Product ID: 13 Name: Electronics Backpack 13 Description: High quality
+electronics backpack 13 with advanced features and durable build. Price:
+$296.18 Rating: 3.5 Color: Silver
+
+Product ID: 14 Name: Electronics Speaker 14 Description: High quality
+electronics speaker 14 with advanced features and durable build. Price:
+$495.87 Rating: 4.3 Color: Blue
+
+Product ID: 15 Name: Fitness Mouse 15 Description: High quality fitness
+mouse 15 with advanced features and durable build. Price: $642.41
+Rating: 3.8 Color: Red
+
+Product ID: 16 Name: Fitness Keyboard 16 Description: High quality
+fitness keyboard 16 with advanced features and durable build. Price:
+$987.1 Rating: 4.9 Color: White
+
+Product ID: 17 Name: Outdoor Keyboard 17 Description: High quality
+outdoor keyboard 17 with advanced features and durable build. Price:
+$582.6 Rating: 3.5 Color: Grey
+
+Product ID: 18 Name: Home Keyboard 18 Description: High quality home
+keyboard 18 with advanced features and durable build. Price: $755.27
+Rating: 3.7 Color: Red
+
+Product ID: 19 Name: Gaming TV 19 Description: High quality gaming tv 19
+with advanced features and durable build. Price: $310.36 Rating: 4.1
+Color: Black
+
+Product ID: 20 Name: Gaming Power Bank 20 Description: High quality
+gaming power bank 20 with advanced features and durable build. Price:
+$750.34 Rating: 4.2 Color: Blue
+
+Product ID: 21 Name: Gaming Keyboard 21 Description: High quality gaming
+keyboard 21 with advanced features and durable build. Price: $691.05
+Rating: 4.1 Color: Grey
+
+Product ID: 22 Name: Office Router 22 Description: High quality office
+router 22 with advanced features and durable build. Price: $654.87
+Rating: 4.9 Color: Blue
+
+Product ID: 23 Name: Fitness Monitor 23 Description: High quality
+fitness monitor 23 with advanced features and durable build. Price:
+$209.75 Rating: 3.7 Color: White
+
+Product ID: 24 Name: Office Headphones 24 Description: High quality
+office headphones 24 with advanced features and durable build. Price:
+$18.96 Rating: 4.8 Color: Green
+
+Product ID: 25 Name: Fitness Power Bank 25 Description: High quality
+fitness power bank 25 with advanced features and durable build. Price:
+$151.71 Rating: 4.3 Color: Grey
+
+Product ID: 26 Name: Electronics TV 26 Description: High quality
+electronics tv 26 with advanced features and durable build. Price:
+$909.35 Rating: 3.8 Color: Grey
+
+Product ID: 27 Name: Electronics Keyboard 27 Description: High quality
+electronics keyboard 27 with advanced features and durable build. Price:
+$448.47 Rating: 3.8 Color: Silver
+
+Product ID: 28 Name: Electronics Speaker 28 Description: High quality
+electronics speaker 28 with advanced features and durable build. Price:
+$264.63 Rating: 4.5 Color: Blue
+
+Product ID: 29 Name: Electronics Tablet 29 Description: High quality
+electronics tablet 29 with advanced features and durable build. Price:
+$860.37 Rating: 4.9 Color: Green
+
+Product ID: 30 Name: Home Router 30 Description: High quality home
+router 30 with advanced features and durable build. Price: $989.8
+Rating: 3.7 Color: Blue
+
+Product ID: 31 Name: Fitness Router 31 Description: High quality fitness
+router 31 with advanced features and durable build. Price: $378.97
+Rating: 4.0 Color: Grey
+
+Product ID: 32 Name: Outdoor Laptop 32 Description: High quality outdoor
+laptop 32 with advanced features and durable build. Price: $72.22
+Rating: 4.1 Color: Silver
+
+Product ID: 33 Name: Home Router 33 Description: High quality home
+router 33 with advanced features and durable build. Price: $962.14
+Rating: 3.7 Color: Red
+
+Product ID: 34 Name: Electronics Mouse 34 Description: High quality
+electronics mouse 34 with advanced features and durable build. Price:
+$112.75 Rating: 3.5 Color: Blue
+
+Product ID: 35 Name: Outdoor Speaker 35 Description: High quality
+outdoor speaker 35 with advanced features and durable build. Price:
+$125.37 Rating: 3.7 Color: Red
+
+Product ID: 36 Name: Gaming Power Bank 36 Description: High quality
+gaming power bank 36 with advanced features and durable build. Price:
+$324.53 Rating: 4.4 Color: White
+
+Product ID: 37 Name: Fitness Camera 37 Description: High quality fitness
+camera 37 with advanced features and durable build. Price: $640.58
+Rating: 3.8 Color: Green
+
+Product ID: 38 Name: Home Printer 38 Description: High quality home
+printer 38 with advanced features and durable build. Price: $777.5
+Rating: 3.8 Color: Red
+
+Product ID: 39 Name: Gaming Laptop 39 Description: High quality gaming
+laptop 39 with advanced features and durable build. Price: $17.73
+Rating: 3.6 Color: Silver
+
+Product ID: 40 Name: Outdoor Mouse 40 Description: High quality outdoor
+mouse 40 with advanced features and durable build. Price: $356.85
+Rating: 4.9 Color: Grey
+
+Product ID: 41 Name: Office Backpack 41 Description: High quality office
+backpack 41 with advanced features and durable build. Price: $973.11
+Rating: 4.9 Color: Black
+
+Product ID: 42 Name: Fitness Power Bank 42 Description: High quality
+fitness power bank 42 with advanced features and durable build. Price:
+$153.07 Rating: 4.7 Color: Red
+
+Product ID: 43 Name: Fitness Headphones 43 Description: High quality
+fitness headphones 43 with advanced features and durable build. Price:
+$582.78 Rating: 4.9 Color: Red
+
+Product ID: 44 Name: Office Laptop 44 Description: High quality office
+laptop 44 with advanced features and durable build. Price: $981.19
+Rating: 3.6 Color: White
+
+Product ID: 45 Name: Home Smart Watch 45 Description: High quality home
+smart watch 45 with advanced features and durable build. Price: $313.36
+Rating: 4.7 Color: Green
+
+Product ID: 46 Name: Outdoor Laptop 46 Description: High quality outdoor
+laptop 46 with advanced features and durable build. Price: $216.08
+Rating: 4.1 Color: Green
+
+Product ID: 47 Name: Electronics Backpack 47 Description: High quality
+electronics backpack 47 with advanced features and durable build. Price:
+$467.13 Rating: 4.3 Color: Silver
+
+Product ID: 48 Name: Outdoor Laptop 48 Description: High quality outdoor
+laptop 48 with advanced features and durable build. Price: $77.86
+Rating: 4.3 Color: White
+
+Product ID: 49 Name: Office Router 49 Description: High quality office
+router 49 with advanced features and durable build. Price: $237.61
+Rating: 3.8 Color: Silver
+
+Product ID: 50 Name: Gaming Keyboard 50 Description: High quality gaming
+keyboard 50 with advanced features and durable build. Price: $530.41
+Rating: 4.8 Color: Silver
+
+Product ID: 51 Name: Gaming Router 51 Description: High quality gaming
+router 51 with advanced features and durable build. Price: $759.03
+Rating: 4.7 Color: Green

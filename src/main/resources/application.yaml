@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: spring-ai
+  ai:
+    openai:
+      api-key: ${API_KEY}
+      base-url: https://api.groq.com/openai
+      chat:
+        options:
+          model: meta-llama/llama-4-scout-17b-16e-instruct
+          temperature: 0.7
+          max-tokens: 2048
+    ollama:
+      chat:
+        options:
+          model: qwen3:1.7b
+      embedding:
+        options:
+          model: nomic-embed-text
+
