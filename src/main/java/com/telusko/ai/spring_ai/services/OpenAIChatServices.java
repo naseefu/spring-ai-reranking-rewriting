@@ -16,6 +16,8 @@ import org.springframework.ai.vectorstore.VectorStore;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Service;
 
+import com.telusko.ai.spring_ai.tools.AgentTools;
+
 @Service
 public class OpenAIChatServices {
 
@@ -23,12 +25,14 @@ public class OpenAIChatServices {
     private final ChatClient rewriterChatClient; // Also our Reranker
     private final VectorStore vectorStore;
     private final ChatMemory chatMemory;
+    private final AgentTools agentTools;
 
     public OpenAIChatServices(
             OpenAiChatModel mainChatModel,
             @Qualifier("groqChatModel") ChatModel lighterChatModel,
             VectorStore vectorStore,
-            ChatMemory chatMemory) {
+            ChatMemory chatMemory,
+            AgentTools agentTools) {
 
         this.mainChatClient = ChatClient.builder(mainChatModel)
                 .defaultAdvisors(MessageChatMemoryAdvisor.builder(chatMemory).build())
@@ -37,6 +41,7 @@ public class OpenAIChatServices {
         this.rewriterChatClient = ChatClient.builder(lighterChatModel).build();
         this.vectorStore = vectorStore;
         this.chatMemory = chatMemory;
+        this.agentTools = agentTools;
     }
 
     public String chatWithAi(String chatId, String query) {
@@ -50,7 +55,13 @@ public class OpenAIChatServices {
                 SearchRequest.builder().topK(10).query(rewrittenQuery).build());
 
         // 3. STAGE 2 RERANKING: Ask the lighter model to pick the best ones
-        List<Document> finalDocuments = rerankDocuments(rewrittenQuery, initialDocuments);
+        List<Document> finalDocuments;
+
+        try {
+            finalDocuments = rerankDocuments(rewrittenQuery, initialDocuments);
+        } catch (Exception e) {
+            finalDocuments = initialDocuments;
+        }
 
         // 4. Build Context
         String context = finalDocuments.stream()
@@ -71,6 +82,7 @@ public class OpenAIChatServices {
         // 6. Call main model
         return mainChatClient
                 .prompt()
+                .tools(agentTools)
                 .advisors(a -> a.param(ChatMemory.CONVERSATION_ID, chatId))
                 .system(systemPrompt)
                 .user(rewrittenQuery)

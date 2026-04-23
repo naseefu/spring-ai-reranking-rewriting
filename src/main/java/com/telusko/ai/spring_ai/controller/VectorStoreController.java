@@ -9,6 +9,7 @@ import org.springframework.ai.vectorstore.VectorStore;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.lang.Nullable;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
@@ -35,8 +36,8 @@ public class VectorStoreController {
     }
 
     @PostMapping("/upload")
-    public ResponseEntity<String> uploadDocument(@RequestParam("file") MultipartFile file) throws IOException{
-        return ResponseEntity.status(HttpStatus.OK).body(vectorStoreServices.embedDocument(file));
+    public ResponseEntity<String> uploadDocument(@RequestParam("file") MultipartFile file, @Nullable @RequestParam("chatId") String chatId) throws IOException{
+        return ResponseEntity.status(HttpStatus.OK).body(vectorStoreServices.embedDocument(file, chatId));
     }
 
 }
